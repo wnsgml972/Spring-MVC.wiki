@@ -22,8 +22,27 @@
 ### 3.1 
 <pre>home은 뭐다.</pre>
 ***
-## 4. DAO
-### 3.1 subjectDAO.java
+## 4. The other
+### 4.1 DAO
+#### 4.1.1 DAOsubjectDAO.java
 <pre>home은 뭐다.</pre>
-### 3.1 Bean Configure
+#### 4.1.2 Bean Configure
+<pre>home은 뭐다.</pre><br/>
+
+### 4.2 Filter
+#### 4.2.1 DAOsubjectDAO.java
 <pre>home은 뭐다.</pre>
+#### 4.2.2 Bean Configure
+<pre>home은 뭐다.</pre><br/>
+
+### 4.3 Service
+#### 4.3.1 DAOsubjectDAO.java
+<pre>home은 뭐다.</pre>
+#### 4.3.2 Bean Configure
+<pre>home은 뭐다.</pre><br/>
+
+### 4.4 Spring Security
+#### 4.4.1 DAOsubjectDAO.java
+<pre>home은 뭐다.</pre>
+#### 4.4.2 Bean Configure
+<pre>home은 뭐다.</pre><br/>
