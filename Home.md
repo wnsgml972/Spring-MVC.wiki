@@ -74,19 +74,16 @@
 <pre>1. @WebFilter("/*")로 설정하여 모든 페이지를 filtering 합니다.
 <br/>2. System.out.println(((HttpServletRequest)request).getRequestURI());
 <br/>   를 이용해 requestURL만 출력합니다.
+<br/>3. web.xml에 encoding과 security filter를 등록합니다.
 </pre>
 
-#### 4.2.2 Bean Configure
-<pre>home은 뭐다.</pre><br/>
 
 ### 4.3 Service
-#### 4.3.1 DAOsubjectDAO.java
-<pre>home은 뭐다.</pre>
-#### 4.3.2 Bean Configure
-<pre>home은 뭐다.</pre><br/>
+#### 4.3.1 SubjectService.java
+<pre>필요한 서비스 작업을 해줍니다.</pre>
 
 ### 4.4 Spring Security
-#### 4.4.1 DAOsubjectDAO.java
-<pre>home은 뭐다.</pre>
-#### 4.4.2 Bean Configure
-<pre>home은 뭐다.</pre><br/>
+#### 4.4.1 Bean Configure
+<pre>1. url을 intercept한 뒤 접근 권한을 확인합니다.
+<br/>2. login 작업과 실패했을 때 url을 설정해줍니다.
+</pre><br/>
