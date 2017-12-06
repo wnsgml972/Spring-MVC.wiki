@@ -61,17 +61,21 @@
 ## 4. The other
 ### 4.1 DAO
 #### 4.1.1 DAOsubjectDAO.java
-<pre>Subject 데이터베이스에서 필요한 CURD 작업을 해줍니다.</pre> <br/>
+<pre>Subject 데이터베이스에서 필요한 CURD 작업을 해줍니다.</pre>
 
 #### 4.1.2 Bean Configure
 <pre>1. 먼저 props에서 프로퍼티를 가져와서 jdbc 매핑합니다.
 <br/>2. dbcp2를 사용하므로 패키지 이름을 주의하며 bean을 설정합니다.
-<br/>3. context:component-scan을 이용해 자동으로 컴포넌트 annotaiton 해놓은 것을 빈으로 등록합니다.
+<br/>3. component-scan을 이용해 자동으로 컴포넌트 annotaiton 해놓은 것을 빈으로 등록합니다.
 </pre><br/>
 
 ### 4.2 Filter
-#### 4.2.1 DAOsubjectDAO.java
-<pre>home은 뭐다.</pre>
+#### 4.2.1 MyFilter
+<pre>1. @WebFilter("/*")로 설정하여 모든 페이지를 filtering 합니다.
+<br/>2. System.out.println(((HttpServletRequest)request).getRequestURI());
+<br/>   를 이용해 requestURL만 출력합니다.
+</pre>
+
 #### 4.2.2 Bean Configure
 <pre>home은 뭐다.</pre><br/>
 
